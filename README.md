@@ -1,2 +1,2 @@
-# estruturas_condicionais_switch_case
-estruturas de condiçãon e switch case
+# Estruturas-condicionais-e-switch-case
+Trabalhando com if, else if, else e estrutura de decisão switch case.
